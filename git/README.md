@@ -32,3 +32,4 @@ git pull                    # Забрать изменения с сервер�
 - [GitHub Docs](https://docs.github.com/ru)
 - [Git Cheat Sheet](https://education.github.com/git-cheat-sheet-education.pdf)
 - [Atlassian Git Tutorials](https://www.atlassian.com/git/tutorials)
+-  [Git – Введение](https://www.youtube.com/watch?v=W4hoc24K93E&list=PLDyvV36pndZFHXjXuwA_NywNrVQO0aQqb)

@@ -99,4 +99,6 @@ Laravel часто возвращает ошибки валидации в фо�
 
 Установите Postman и отправьте первый запрос: [Установка Postman](installation.md) → [Быстрый старт](quick-start.md).
 
+Те же маршруты файлом OpenAPI: [Swagger](../swagger/README.md).
+
 Видео по REST и HTTP: [Тестирование API — GET и POST](https://www.youtube.com/watch?v=VqjaDULOYOM) · [все видео](videos.md).

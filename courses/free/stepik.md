@@ -16,7 +16,7 @@
 |--------|------------|
 | [Веб-разработка](https://stepik.org/catalog?q=%D0%B2%D0%B5%D0%B1) | HTML, CSS, JavaScript |
 | [Python](https://stepik.org/catalog?q=Python) | Основы и практика |
-| [SQL](https://stepik.org/catalog?q=SQL) | Запросы и БД |
+| [SQL](https://stepik.org/catalog?q=SQL) | Запросы и БД; см. также [бесплатные курсы по SQL](sql.md) |
 | [JavaScript](https://stepik.org/catalog?q=JavaScript) | Core JS |
 | [DevOps / Linux](https://stepik.org/catalog?q=Linux) | Сети, Linux, автоматизация |
 
@@ -31,6 +31,7 @@
 | [RS School](rs-school.md) | Бесплатный полный трек JS/Frontend |
 | [Платные курсы Stepik](../paid/stepik.md) | Программы с оплатой и поддержкой |
 | [JavaScript](../../Frontend/js/README.md) | Материалы по JS в этой книге |
+| [SQL — бесплатные курсы](sql.md) | Тренажёр Stepik и другие источники |
 | [MySQL](../../mysql/README.md) | SQL в этой книге |
 
 ## Полезные ссылки

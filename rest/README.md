@@ -7,6 +7,7 @@
 | Раздел | Описание |
 |--------|----------|
 | [Postman](postman/README.md) | Установка, первый запрос, коллекции, тесты, видео |
+| [Swagger](swagger/README.md) | OpenAPI, Swagger Editor и UI, тот же набор маршрутов, импорт в Postman |
 
 ## Быстрая шпаргалка
 

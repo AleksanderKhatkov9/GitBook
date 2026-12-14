@@ -4,7 +4,7 @@
 
 | Раздел | Описание |
 |--------|----------|
-| [Бесплатные курсы](free/README.md) | RS School, Stepik, LeetCode, Codewars и др. |
+| [Бесплатные курсы](free/README.md) | RS School, Stepik, SQL, LeetCode, Codewars и др. |
 | [Платные курсы](paid/README.md) | TeachMeSkills, платные курсы Stepik |
 
 ## Связанные разделы в этой книге

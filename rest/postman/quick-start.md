@@ -160,7 +160,7 @@ pm.test("Returns array of users", function () {
 | Видеоуроки по Postman | [Видео](videos.md) |
 | Переменные и environments | [Postman Variables](https://learning.postman.com/docs/sending-requests/variables/) |
 | Авторизация OAuth 2.0 | [Authorization](https://learning.postman.com/docs/sending-requests/authorization/authorization/) |
-| Импорт OpenAPI/Swagger | [Import data](https://learning.postman.com/docs/getting-started/importing-and-exporting/importing-data/) |
+| Импорт OpenAPI/Swagger | [Swagger — быстрый старт](../swagger/quick-start.md) · [Import data](https://learning.postman.com/docs/getting-started/importing-and-exporting/importing-data/) |
 | Запуск коллекции в CI | [Collection Runner](https://learning.postman.com/docs/collections/running-collections/intro-to-collection-runs/) |
 
 Связанные главы книги: [Laravel — маршруты](../../Backend/laravel/routing.md), [JavaScript — сетевые запросы](../../Frontend/js/introduction/network.md).

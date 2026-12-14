@@ -17,6 +17,10 @@ MySQL — реляционная СУБД. Данные хранятся в та
 | [6. Соединение таблиц](joins.md) | JOIN, UNION |
 | [7. Встроенные функции](functions.md) | Строки, числа, даты, CASE, IF |
 
+## Курсы
+
+Бесплатные внешние курсы и тренажёры: [SQL](../courses/free/sql.md) (Stepik «Интерактивный тренажёр», SQLBolt, HackerRank и др.).
+
 ## Laravel
 
 Подключение и миграции: [База данных](../Backend/laravel/database.md), [Eloquent ORM](../Backend/laravel/eloquent.md), конфигурация в [configuration.md](../Backend/laravel/configuration.md).

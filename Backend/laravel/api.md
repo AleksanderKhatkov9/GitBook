@@ -4,7 +4,7 @@
 
 Laravel отдаёт JSON для SPA, мобильного клиента и Next.js. Web-маршруты (`web.php`) используют сессию и CSRF; API — токен или cookie Sanctum, без CSRF-форм.
 
-Связанные разделы: [Маршруты](routing.md) · [Контроллеры](controllers.md) · [Валидация](validation.md) · [Postman](../../rest/postman/README.md) · [Laravel + Next.js](../../devops/laravel-next/README.md).
+Связанные разделы: [Маршруты](routing.md) · [Контроллеры](controllers.md) · [Валидация](validation.md) · [Postman](../../rest/postman/README.md) · [Swagger](../../rest/swagger/README.md) · [Laravel + Next.js](../../devops/laravel-next/README.md).
 
 ## Подключение
 
@@ -86,4 +86,4 @@ Route::middleware('throttle:60,1')->group(function () {
 php artisan route:list --path=api
 ```
 
-В Postman: коллекция на `https://example.com/api/posts`, заголовок `Accept: application/json`. Основы методов: [REST](../../rest/README.md).
+В Postman: коллекция на `https://example.com/api/posts`, заголовок `Accept: application/json`. Описание тех же маршрутов файлом OpenAPI: [Swagger](../../rest/swagger/quick-start.md). Основы методов: [REST](../../rest/README.md).

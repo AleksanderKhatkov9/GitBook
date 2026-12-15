@@ -9,6 +9,7 @@
 | **GrammarWay** | [grammarway.com/ru](https://grammarway.com/ru/) | Смотреть правило по теме, примеры на русском |
 | **English Grammar in Use** | [PDF (Murphy)](https://www.hasanboy.uz/wp-content/uploads/2017/11/English-grammar-in-Use.pdf) | Юнит = правило + упражнения; проверять ответы |
 | **English File Pre-Intermediate** | [FlipHTML5](https://online.fliphtml5.com/aznks/ifwn/#p=1) | Уроки: грамматика + слова + аудирование |
+| **Курс Intermediate в этой книге** | [english/intermediate](intermediate/README.md) | 10 юнитов B1–B2: правила, 30 упражнений на тему, ключи, speaking |
 
 
 

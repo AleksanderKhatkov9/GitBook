@@ -32,7 +32,7 @@ npm run serve
 | [Admin](admin/README.md)             | [Filament](admin/filament/README.md), [Nova](admin/nova/README.md), [Moonshine](admin/moonshine/README.md), [AdminLTE](admin/adminlte/README.md) |
 | [DevOps](devops/README.md)           | Docker, [Laravel Compose](devops/docker/laravel-compose/README.md), Vagrant, Nginx, Deployer, [Laravel + Next.js](devops/laravel-next/README.md), [VPN Gate](devops/vpn/README.md) |
 | [Git](git/README.md)                 | Git, GitHub, ветки, команды                                                                                                                      |
-| [REST](rest/README.md)               | REST API, [Postman](rest/postman/README.md) — запросы, коллекции, тесты                                                                          |
+| [REST](rest/README.md)               | REST API, [Postman](rest/postman/README.md), [Swagger](rest/swagger/README.md) — запросы, OpenAPI, коллекции                                      |
 | [Алгоритмы](algorithm/README.md)     | Подготовка к собеседованиям: синтаксис → LeetCode                                                                                                |
 | [Собеседования](interview/README.md) | [PHP](interview/php.md), [MySQL](interview/mysql.md), [PHP/Laravel](interview/php-laravel.md), [Laravel](interview/laravel.md)                     |
 | [Курсы](courses/README.md)           | [Бесплатные](courses/free/README.md), [Платные](courses/paid/README.md)                                                                          |
@@ -111,7 +111,8 @@ GitBook/
 │   └── vpn/               ← VPN Gate (SoftEther)
 ├── git/
 ├── rest/                  ← REST API
-│   └── postman/           ← Postman: установка, запросы, тесты
+│   ├── postman/           ← Postman: установка, запросы, тесты
+│   └── swagger/           ← Swagger: OpenAPI, Editor, UI
 ├── algorithm/             ← подготовка к собеседованиям
 ├── interview/             ← вопросы PHP Core + MySQL
 ├── courses/               ← курсы

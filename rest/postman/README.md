@@ -52,6 +52,7 @@ DELETE /api/users/1        → удаление
 
 | Раздел | Связь |
 |--------|-------|
+| [Swagger](../swagger/README.md) | Файл OpenAPI на те же маршруты; его импортируют в коллекцию |
 | [Laravel — маршруты](../../Backend/laravel/routing.md) | Определение REST API в `routes/api.php` |
 | [Laravel — контроллеры](../../Backend/laravel/controllers.md) | Логика обработки запросов |
 | [JavaScript — сетевые запросы](../../Frontend/js/introduction/network.md) | `fetch` на стороне клиента |

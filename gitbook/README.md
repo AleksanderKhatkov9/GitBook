@@ -27,7 +27,7 @@ GitBook/
 ├── admin/                 ← Filament, Nova, Moonshine, AdminLTE
 ├── devops/                ← Docker, Vagrant, Linux, Nginx, Deployer
 ├── git/
-├── rest/                  ← REST API, Postman
+├── rest/                  ← REST API, Postman, Swagger
 ├── algorithm/
 ├── courses/
 ├── career/

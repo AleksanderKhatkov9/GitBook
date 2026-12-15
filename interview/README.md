@@ -1,6 +1,6 @@
 # Собеседования
 
-Основные вопросы на собеседовании на позицию **PHP Core + MySQL**, плюс отдельный блок по **Laravel**.
+Основные вопросы на собеседовании на позицию **PHP Core + MySQL**, плюс отдельные блоки по **Laravel** и **JavaScript**.
 
 | Раздел | Описание |
 |--------|----------|
@@ -8,6 +8,7 @@
 | [MySQL](mysql.md) | SQL, индексы, JOIN, транзакции, нормализация |
 | [PHP/Laravel подготовка](php-laravel.md) | План подготовки по обратной связи Innovace: типы, ООП, SOLID, DI, SQL |
 | [Laravel](laravel.md) | Container, Eloquent, middleware, очереди, auth, тесты |
+| [JavaScript](js.md) | Типы, замыкания, `this`, прототипы, event loop, DOM |
 
 ## Как готовиться
 
@@ -23,6 +24,7 @@
 | PHP Core | Типы, области видимости, ООП, `Throwable`, массивы, PDO |
 | MySQL | SELECT с JOIN, индексы, транзакции, нормализация 1–3NF |
 | Laravel | Container, Eloquent, N+1, middleware, очереди, Policies |
+| JavaScript | Типы, `this`, замыкания, промисы, event loop, DOM |
 | Безопасность | SQL-инъекции, XSS, CSRF, хеш паролей, prepared statements |
 | Практика | Разбор кода, SQL-задача, простой алгоритм на PHP |
 
@@ -35,5 +37,6 @@
 | [ООП](../Backend/php/OOP/README.md) | Классы, наследование, трейты |
 | [Безопасность PHP](../Backend/php/security.md) | XSS, SQL, сессии |
 | [MySQL](../mysql/README.md) | Структура, запросы, JOIN |
+| [JavaScript](../Frontend/js/README.md) | Теория языка, DOM, асинхронность |
 | [Алгоритмы](../algorithm/README.md) | Coding interview |
 | [Карьера](../career/README.md) | Поиск вакансий |
